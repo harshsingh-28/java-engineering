@@ -11,5 +11,4 @@ grindathon?
 - [ ] Java fundamentals
 - [ ] Object-oriented programming
 - [ ] Collections Framework
-- [ ] DSA
 - [ ] Spring Boot
